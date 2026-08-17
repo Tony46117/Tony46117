@@ -21,7 +21,7 @@ A **Full Stack Developer** and problem-solver based in Kenya, building responsiv
  
  [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tony46117&layout=compact&count_private=true&theme=blue-green&title_color=00b3ff)](#)
 
-[![cipher's current streak](https://streak-stats.demolab.com/?user=Tony46117&count_private=true&theme=blue-green&title_color=00b3ff)](#)
+[![cipher's current streak](https://streak-stats.demolab.com/?user=Tony46117&theme=blue-green&title_color=00b3ff)](#)
 
 <p align="center">
      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
