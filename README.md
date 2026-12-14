@@ -1,24 +1,51 @@
 <p align="center">
 <pre>
-                 .------------------------.
-                /                          \
-               /    🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥     \
-              /    🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥    \
-      _______/______________________________\_______
-     (______________________________________________)
-                    .------------------.
-                   /                    \
-                  |   ▄▄▄▄▄▄  ▄▄▄▄▄▄     |
-                  |   ██████  ██████     |
-                  |                      |
-                  |       -------        |
-                   \                    /
-                    '.                .'
-                      '--------------'
-                 ______/            \______
-               .'                        '.
-             _/                            \_
-            (________________________________)
+                                                           .:::..
+                                     :aaahhh:.          .bbbddddddppp:..
+                                   :aaaaaaaahhhhh:....:kbbbbbdddddpppppqqqq:.
+                                  oooooaaaaaaahhhhhkkkkkbbbbbbdddddpppppqqqqqww:.
+                                 ooooooooaaaaahhhhhhkkkkkbbbbbdddddpppppqqqqqwwwwwmm:.
+                                :ooooooooaaaaahhhhhhkkkkkbbbbbdddddpppppqqqqqwwwwwmmmmmZ.
+                                aooooooaaaaaaahhhhhkkkkkbbbbbbdddddpppppqqqqqwwwwwmmmmmZZZ:
+                               aaaaaaaaaaaaahhhhhhkkkkkkbbbbbdddddpppppqqqqqqwwwwwmmmmmZZZZZ:
+                              :haaaaaaaaahhhhhhhkkkkkkkbbbbbddddddpppppqqqqqwwwwwmmmmmmZZZZZO.
+                             .hhhhhhhhhhhhhhhhkkkkkkkbbbbbbddddddpppppqqqqqwwwwwwmmmmmZZZZZOOO
+                             kkhhhhhhhhhhkkkkkkkkkkbbbbbbddddddppppppqqqqqqwwwwwmmmmmZZZZZZOOO:
+                            :kkkkkkkkkkkkkkkkkkbbbbbbbbdddddddppppppqqqqqwwwwwwmmmmmmZZZZZOOOOO
+                           .bbbkkkkkkkkkkbbbbbbbbbbbddddddddppppppqqqqqqwwwwwwmmmmmmZZZZZOOOOO0.
+                           bbbbbbbbbbbbbbbbbbbbbbddddddddpppppppqqqqqqqwwwwwwmmmmmZZZZZZOOOOOO00
+                          $ddddbbbbbbbbbbdddddddddddddppppppppqqqqqqqwwwwwwmmmmmmZZZZZZOOOOO0000.
+                         :%%dddddddddddddddddddddppppppppppqqqqqqqwwwwwwwmmmmmmZZZZZZOOOOOO000000
+                ...:::::$%%%%%pddddddddddppppppppppppppqqqqqqqqqwwwwwwwmmmmmmmZZZZZZOOOOOO000000Q
+         .:wqqqqqqqqqqpp%%%%%%%%ppppppppppppppppppqqqqqqqqqqqwwwwwwwmmmmmmmZZZZZZZOOOOOO000000QQQ:
+     .:wwwwwwwwwqqqqqqqq%%%%%%%%%@ppppppqqqqqqqqqqqqqqqqwwwwwwwwwmmmmmmmmZZZZZZZOOOOOO0000000QQQQQ
+   .mmmmmmwwwwwwwwwwwwqq%%%%%%%%%%%$$qqqqqqqqqqqqqqwwwwwwwwwwwmmmmmmmmZZZZZZZZOOOOOO0000000QQQQQQL:
+  ZZZmmmmmmmmmmwwwwwwwwww%%%%%%%%%%%%%$wwwwwwwwwwwwwwwwwwmmmmmmmmmmZZZZZZZZOOOOOOO0000000QQQQQQLLLL
+ ZZZZZZZZmmmmmmmmmmmmwwwww%%%%%%%%%%%%%%%$%wwwwwwwwmmmmmmmmmmmmZZZZZZZZZOOOOOOOO0000000QQQQQQLLLLLL:
+ OOOZZZZZZZZZZmmmmmmmmmmmmm@%%%%%%%%%%%%%%%%%$$mmmmmmmmmmmZZZZZZZZZZOOOOOOOOO0000000QQQQQQQLLLLLLL%%
+.OOOOOOOZZZZZZZZZZZZZmmmmmmmm$%%%%%%%%%%%%%%%%%%%$%mZZZZZZZZZZZZOOOOOOOOOO00000000QQQQQQQLLLLLLLC%%%CC:.
+ 00OOOOOOOOOOZZZZZZZZZZZZZZZZZZ$%%%%%%%%%%%%%%%%%%%%%%$@$ZZOOOOOOOOOOO00000000QQQQQQQQLLLLLLLCC$%%%%$JJJJJ.
+ 000000OOOOOOOOOOOOOOZZZZZZZZZZZZ%%%%%%%%%%%%%%%%%%%%%%%%%%%%$%$O0000000000QQQQQQQQLLLLLLLLC%$%%%%%%%JJJUUUUU.
+  00000000000OOOOOOOOOOOOOOOOOOOOOOO@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%$$@@@%%%%%%%%%@@$$%%%%%%%%%%%%%JUUUUUUUYY.
+   QQQ00000000000000OOOOOOOOOOOOOOOOOOO@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%$UUUUUUYYYYYY.
+    QQQQQQQQ0000000000000000000000000000000@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%$UUUUYYYYYYYXXXX
+     .QQQQQQQQQQQQQQ000000000000000000000000000@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%UUUYYYYYYYXXXXXXX:
+       :LLLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ%$%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%$UUUYYYYYYYYXXXXXXXzzz:
+         :LLLLLLLLLLLQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQLLLLLL$@$%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%$%UUUYYYYYYYYXXXXXXXzzzzzzz.
+           :LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLCCCCCCC$%%@@@$$$$$$$$$@@%$UUUUUUYYYYYYYYXXXXXXXXzzzzzzzccc
+             .CCCCCCCLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLCCCCCCCCCCCCCCCCCJJJJJJJJJJJUUUUUUUUUUYYYYYYYYXXXXXXXXzzzzzzzcccccc.
+                :CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCJJJJJJJJJJJJJUUUUUUUUUUUYYYYYYYYYXXXXXXXXzzzzzzzccccccccv.
+                   :JCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCJJJJJJJJJJJJJJJJJJUUUUUUUUUUUUYYYYYYYYYYXXXXXXXXXzzzzzzzzcccccccvvvv
+                      :JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJUUUUUUUUUUUUUUYYYYYYYYYYYXXXXXXXXXzzzzzzzzccccccccvvvvvvv
+                         .:JJJJJJJJJJJJJJJJJJJJJJJJUUUUUUUUUUUUUUUUUUUYYYYYYYYYYYYXXXXXXXXXXzzzzzzzzzccccccccvvvvvvvvu
+                             .UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUYYYYYYYYYYYYYYYXXXXXXXXXXXzzzzzzzzzcccccccccvvvvvvvvuuu.
+                                 .:UUUUUUUUUUUUUUUYYYYYYYYYYYYYYYYYYYYXXXXXXXXXXXXXzzzzzzzzzzccccccccccvvvvvvvvuuuuu.
+                                     .:YYYYYYYYYYYYYYYYYYYYYYYXXXXXXXXXXXXXXXXzzzzzzzzzzzccccccccccvvvvvvvvvuuuuuu:
+                                          .:YYYYYYXXXXXXXXXXXXXXXXXXXXXzzzzzzzzzzzzzcccccccccccvvvvvvvvvuuuuuuuu:
+                                               ..:XXXXXXXXXXXXzzzzzzzzzzzzzzzzccccccccccccvvvvvvvvvvuuuuuuuuun.
+                                                     ..::zzzzzzzzzzzzzzccccccccccccccvvvvvvvvvvvuuuuuuuuun:.
+                                                             ...::cccccccccccccvvvvvvvvvvvvuuuuuuuuu:..
+                                                                         ......::::::::::.....
 </pre>
 </p>
 
