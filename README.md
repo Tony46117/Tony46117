@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/cipher-redhat.svg" width="500" alt="ASCII portrait of cipher — a hacker with glasses wearing the Red Hat Enterprise fedora" />
-</p>
-
 <h1 align="center">Hi, I'm cipher <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="36" /></h1>
 
 <p align="center">
