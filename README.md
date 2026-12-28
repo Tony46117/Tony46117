@@ -1,75 +1,55 @@
 <p align="center">
-<pre>
-                       <span style="color:#cc0000">[){<</span>       <span style="color:#cc0000"><nLJct}<</span>
-                     <span style="color:#cc0000">XZZZZZZLr()f0ZZZZZZZZZZX/-</span>
-                    <span style="color:#cc0000">0ZZZZZZZZZZZZZZZZZZZZZZZZZZZZc1</span>
-                   <span style="color:#cc0000">vZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZr</span>
-                  <span style="color:#cc0000">}ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZu</span>
-                  <span style="color:#cc0000">ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ1</span>
-                 <span style="color:#cc0000">CZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ</span>
-                <span style="color:#cc0000">|ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ?</span>
-               <span style="color:#111111">{</span><span style="color:#cc0000">kZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZQ</span>
-          <span style="color:#cc0000"><_]}\</span><span style="color:#111111">$@o</span><span style="color:#cc0000">mZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ_</span>
-    <span style="color:#cc0000">}nQZZZZZZZ</span><span style="color:#111111">M$$$B</span><span style="color:#cc0000">owZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZJ</span>
-  <span style="color:#cc0000">XZZZZZZZZZZZ</span><span style="color:#111111">*$$$$$@W</span><span style="color:#cc0000">kmZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ></span>
- <span style="color:#cc0000">ZZZZZZZZZZZZZm</span><span style="color:#111111">W$$$$$$$@W</span><span style="color:#cc0000">hqZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZC</span>
-<span style="color:#cc0000">jZZZZZZZZZZZZZZZk</span><span style="color:#111111">%$$$$$$$$$%M</span><span style="color:#cc0000">apmZZZZZZZZZZZZZZZZZZZZZZZZZZd</span><span style="color:#111111">@</span><span style="color:#cc0000">t<</span>
-<span style="color:#cc0000">(ZZZZZZZZZZZZZZZZmh</span><span style="color:#111111">8$$$$$$$$$$$@8Mo</span><span style="color:#cc0000">kdwZZZZZZZZZZZZZZZZZwk</span><span style="color:#111111">M@$*</span><span style="color:#cc0000">ZZz}</span>
- <span style="color:#cc0000">LZZZZZZZZZZZZZZZZZZp</span><span style="color:#111111">*%$$$$$$$$$$$$$$$@%8WM#*o</span><span style="color:#cc0000">ooo</span><span style="color:#111111">o*#M&B@$$$$W</span><span style="color:#cc0000">ZZZZZn</span>
-  <span style="color:#cc0000">XZZZZZZZZZZZZZZZZZZZZpa</span><span style="color:#111111">W@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@</span><span style="color:#cc0000">dZZZZZZZu</span>
-   <span style="color:#cc0000">{ZZZZZZZZZZZZZZZZZZZZZZmph</span><span style="color:#111111">#8@$$$$$$$$$$$$$$$$$$$$$$$$$@W</span><span style="color:#cc0000">pZZZZZZZZZZ></span>
-     <span style="color:#cc0000">\ZZZZZZZZZZZZZZZZZZZZZZZZZmpka</span><span style="color:#111111">#W8B@$$$$$$$$$$$$$B&#</span><span style="color:#cc0000">kwZZZZZZZZZZZZZ</span>
-       <span style="color:#cc0000">[CZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZmwqpdbbbkbbdqmZZZZZZZZZZZZZZZZZZf</span>
-          <span style="color:#cc0000">\OZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZr</span>
-             <span style="color:#cc0000">(JZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ~</span>
-                <span style="color:#cc0000">-r0ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZj</span>
-                    <span style="color:#cc0000">_tUZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ}</span>
-                         <span style="color:#cc0000">?/XZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZO\</span>
-                               <span style="color:#cc0000">?|nUZZZZZZZZZZZZZZZZZZZZZZZZZZZZz(</span>
-                                       <span style="color:#cc0000">+[)/ruzYJCLLLJJXcxt)?i</span>
+  <img src="assets/cipher-redhat.svg" width="500" alt="ASCII portrait of cipher — a hacker with glasses wearing the Red Hat Enterprise fedora" />
+</p>
 
-..............>(||}>"..............................">}||(>..............
-...........<t\<...........,<_-?[[}{{{{}[[?-_<,...........<\t<...........
-.........ln?..........i?[1?>iiiiiiiiiiiiiiii>?1[?i..........?nl.........
-........;L.........<[{+iiiiiiiiiiiiiiiiiiiiiiiiii+{[<.........L;........
-........";......"]1~iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii~1]"......;"........
-...............}1iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii1}...............
-.............+(>iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii>(+.............
-............(?iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii?(............
-...........t~+{{1{{}]_+<iiiiiiiiiiiiiiiiiiiiiiii<+_]}{{1{{+~t...........
-..........\+iiiiiii>~_][{1{{1{1{{}iiii}{{1{1{{1{[]_~>iiiiiii+\..........
-........._{iiiiiiii_}(///|)]<iiiiiiiiiiiiii<])|///(}_iiiiiiii{_.........
-.........xiiiii[fft1?~iii<+}\tf\<iiiiii<\ft\}+<iii~?1tff[iiiiix.........
-......i~_tiii<z)iiiiiiiiiiiiiii+u(iiii(u+iiiiiiiiiiiiiii)z<iiit_~i......
-.....?>ii~{ii|jiiiiiii<pviiiiiiiiZ((((Ziiiiiiiivp<iiiiiiij|ii{~ii>?.....
-.....)iiii(iiint<iiiiiiiiiiiiii[v}iiii}v[iiiiiiiiiiiiii<tniii(iiii).....
-.....)iiii(iiii+/ff/)[---]}\ttf{iii/xiii{ftt\}]---[)/ff/+iiii(iiii).....
-.....!?ii{-iiiiiiiii+]{11[?<iiiiii-/11iiiiii<?[11{]+iiiiiiiii-{ii?!.....
-.......!!?{iiiiiiiiiiiiiiiiiiiiiiiniix>iiiiiiiiiiiiiiiiiiiiii{?!!.......
-..........\+iiiiiiiiiiiiiiiiiiiii/-ii~riiiiiiiiiiiiiiiiiiiii+\..........
-...........t~iiiiiiiiiiiiiiiiiiii)iiii)<iiiiiiiiiiiiiiiiiii~t...........
-............(?iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii?(............
-.............+(>iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii>(+.............
-...............}1iiiiiii1|<iiiiiiiiiiiiiiiiii<|1iiiiiii1}...............
-................"]1~iiiii>1))(((1{]]]]{1((())1>iiiii~1]"................
-...................<[{+iiiiiiiii>~____~>iiiiiiiii+{[<...................
-......................i?[1?>iiiiiiiiiiiiiiii>?1[?i......................
-..........................,<_-?[[}{{{{}[[?-_<,..........................
-........................................................................
-</pre>
+<h1 align="center">Hi, I'm cipher <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="36" /></h1>
+
+<p align="center">
+  <b>Full Stack Developer</b> &amp; problem-solver based in Kenya — building responsive, useful products for the web,
+  from bus ticketing platforms to autonomous trading software.
 </p>
 
 <p align="center">
-  <img src="https://api.iconify.design/simple-icons/python.svg?color=white&height=40" width="40" height="40" alt="Python" />
-  <img src="https://api.iconify.design/simple-icons/typescript.svg?color=white&height=40" width="40" height="40" alt="TypeScript" />
-  <img src="https://api.iconify.design/simple-icons/javascript.svg?color=white&height=40" width="40" height="40" alt="JavaScript" />
-  <img src="https://api.iconify.design/simple-icons/html5.svg?color=white&height=40" width="40" height="40" alt="HTML5" />
-  <img src="https://api.iconify.design/simple-icons/css.svg?color=white&height=40" width="40" height="40" alt="CSS" />
-  <img src="https://api.iconify.design/simple-icons/react.svg?color=white&height=40" width="40" height="40" alt="React" />
-  <img src="https://api.iconify.design/simple-icons/vite.svg?color=white&height=40" width="40" height="40" alt="Vite" />
-  <img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=white&height=40" width="40" height="40" alt="Node.js" />
-  <img src="https://api.iconify.design/simple-icons/git.svg?color=white&height=40" width="40" height="40" alt="Git" />
-  <img src="https://api.iconify.design/simple-icons/github.svg?color=white&height=40" width="40" height="40" alt="GitHub" />
-  <img src="https://api.iconify.design/devicon-plain/vscode.svg?color=white&height=40" width="40" height="40" alt="Visual Studio Code" />
-  <img src="https://api.iconify.design/simple-icons/markdown.svg?color=white&height=40" width="40" height="40" alt="Markdown" />
+  Open to project collaborations · You can reach me through:
+</p>
+
+<p align="center">
+  <a href="mailto:toxicmuchacho@gmail.com" title="Email"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="30" align="center" /></a>
+  <a href="https://wa.me/254758922294" title="WhatsApp"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" height="30" align="center" /></a>
+</p>
+
+## 🚀 My Recent Projects
+
+| Project | What it does | Link |
+| --- | --- | --- |
+| **Greenline Royal Bus** | Bus ticketing platform | [greenlineroyal.com/bus](https://greenlineroyal.com/bus/) |
+| **ur** | Autonomous EURUSD trading | [Tony46117/ur](https://github.com/Tony46117/ur) |
+| **Lings** | Seedling sales | [Tony46117/lings](https://github.com/Tony46117/lings) |
+| **Luxury Auto Spa LA** | Auto spa website | [Tony46117/spa](https://github.com/Tony46117/spa) |
+
+## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css,react,vite,nodejs,git,github,vscode,markdown&amp;perline=12" alt="Python, TypeScript, JavaScript, HTML, CSS, React, Vite, Node.js, Git, GitHub, VS Code, Markdown" />
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Tony46117?style=flat-square&amp;logo=github&amp;label=Followers&amp;color=ee0000&amp;labelColor=0d1117" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/Tony46117?style=flat-square&amp;logo=github&amp;label=Stars&amp;color=ee0000&amp;labelColor=0d1117" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/last-commit/Tony46117/Tony46117?style=flat-square&amp;logo=git&amp;label=Last%20commit&amp;color=ee0000&amp;labelColor=0d1117" alt="Last commit" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tony46117"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Tony46117&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;line_height=24&amp;theme=transparent&amp;title_color=ee0000&amp;icon_color=ee0000&amp;text_color=8b949e" alt="cipher's GitHub stats" /></a>
+  <a href="https://github.com/Tony46117"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tony46117&amp;layout=compact&amp;count_private=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=ee0000&amp;text_color=8b949e" alt="cipher's top languages" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tony46117"><img src="https://streak-stats.demolab.com/?user=Tony46117&amp;theme=transparent&amp;hide_border=true&amp;title_color=ee0000&amp;ring=ee0000&amp;fire=ee0000&amp;currStreakLabel=ee0000&amp;sideLabels=8b949e&amp;currStreakNum=ee0000&amp;sideNums=8b949e&amp;dates=8b949e" alt="cipher's GitHub streak" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer-wave.svg" width="100%" alt="" />
 </p>
